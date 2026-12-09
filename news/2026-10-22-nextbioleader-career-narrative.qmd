@@ -1,0 +1,65 @@
+---
+title: "Defining your narrative in research and medicine: An invited talk for Next BioLeader"
+date: 2026-10-22
+description: "Dr. Weldy shares his personal journey as a physician-scientist, reflecting on nonlinear career paths, navigating uncertainty, finding purpose, and the importance of mentorship in science and medicine."
+image: ../images/news/NextBioLeader.png
+---
+
+Dr. Weldy was invited to speak at Stanford as part of the 
+**Next BioLeader Physician-Scientist Series**, presenting a talk 
+entitled *Good Luck — Bad Luck: Defining Your Narrative in 
+Research and Medicine*.
+
+Drawing on nearly two decades of training and career development, 
+Dr. Weldy shared his personal journey from graduate school to 
+clinical medicine and ultimately to establishing an independent 
+research laboratory at Stanford. Rather than presenting a linear 
+path to becoming a physician-scientist, the talk explored the 
+uncertainties, setbacks, and unexpected opportunities that have 
+shaped his career.
+
+A central theme of the presentation was the idea that building a 
+career in science may be more like creating a **painting than 
+assembling a puzzle**. What initially appear to be imperfections 
+or detours can ultimately become defining features of a meaningful 
+and fulfilling career.
+
+The presentation explored several challenges common to those 
+pursuing careers in science and medicine:
+
+- Finding a sense of purpose and fulfillment in your work.
+- Navigating setbacks and recognizing unexpected opportunities.
+- Balancing ambition with patience throughout a long training path.
+- Recognizing the importance of a meaningful life beyond your career.
+- Finding the right mentorship at different stages of professional 
+  development.
+
+These perspectives are central to Dr. Weldy's approach to 
+[mentorship](../mentorship.qmd) and to the environment we aim to 
+create within the Weldy Lab.
+
+**Next BioLeader** provides career development workshops, 
+mentorship, and research opportunities for students and researchers 
+pursuing careers in the biosciences.
+
+### Watch the presentation
+
+*Good Luck — Bad Luck: Defining Your Narrative in Research and Medicine*
+
+<video
+  controls
+  playsinline
+  preload="none"
+  poster="../images/news/NextBioLeader.png"
+  style="width:100%; border-radius:8px; background-color:#000;">
+  <source src="../videos/NextBioLeaderTalk.mp4" type="video/mp4">
+  Your browser does not support embedded video playback.
+</video>
+
+*Next BioLeader Physician-Scientist Series | October 22, 2026 | 51 minutes*
+
+### Learn more
+
+- [Next BioLeader event](https://nextbioleader.org/events/mdphd-2026-chad-weldy/)
+- [Next BioLeader](https://nextbioleader.org/)
+- [The Weldy Lab: On Mentorship](../mentorship.qmd)
