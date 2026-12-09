@@ -3,7 +3,7 @@ title: "On Mentorship"
 toc: false
 ---
 
-*My path to science and medicine has been anything but linear.* In fact my path can be easily described as — *backwards*. After undergraduate training, I went directly into a PhD and subsequently a postdoctoral fellowship. It was through this experience that my interest in medicine and a drive to become a physician-scientist were formed.
+My path to science and medicine has been anything but linear. In fact my path can be easily described as — backwards. After undergraduate training, I went directly into a PhD and subsequently a postdoctoral fellowship. It was through this experience that my interest in medicine and a drive to become a physician-scientist were formed.
 
 Ultimately, this led to medical school, residency in internal medicine, cardiology fellowship, another postdoctoral fellowship, and now faculty and principal investigator. Despite this circuitous path spanning nearly two decades, I genuinely feel that, for me, I could not imagine any alternative — *this was the path that I needed*.
 
@@ -41,8 +41,20 @@ These experiences have reinforced a perspective that I now carry forward into th
 
 I encourage trainees to think less about constructing a perfectly coherent narrative from the outset, and more about pursuing meaningful questions, remaining open to new directions, and recognizing that what may initially seem like “bad luck” can, over time, become something far more valuable.
 
+### Defining your narrative in research and medicine
+
+In October 2026, I had the opportunity to explore these ideas in greater depth during an invited presentation for the [Next BioLeader](https://nextbioleader.org/) Physician-Scientist Series at Stanford.
+
+In this talk, I reflect candidly on my own path through science and medicine, including the challenges of finding a sense of purpose, navigating perceived failures, balancing ambition with patience, and recognizing the importance of a meaningful life beyond our careers.
+
+My hope in sharing these experiences is not to suggest that there is a right way to build a career in science, but rather to encourage others to embrace the uncertainty inherent in these paths and to recognize that the opportunities that ultimately define us may not be the ones we originally envisioned.
+
+[![](images/news/NextBioLeader.png){fig-align="center" width=80%}](news/2026-10-22-nextbioleader-career-narrative.qmd)
+
+**[Watch the presentation: Good Luck — Bad Luck: Defining Your Narrative in Research and Medicine →](news/2026-10-22-nextbioleader-career-narrative.qmd)**
+
+*Next BioLeader Physician-Scientist Series | October 22, 2026 | 51 minutes*
+
 ---
 
 ![](images/pnw_family.jpg){.mentorship-img}
-
-
