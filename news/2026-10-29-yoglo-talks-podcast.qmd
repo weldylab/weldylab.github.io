@@ -1,0 +1,44 @@
+---
+title: "Dr. Weldy discusses careers in science and medicine on YoGlo Talks"
+date: 2026-10-29
+description: "Dr. Weldy joins YoGlo Talks, a high school student-led podcast, for a conversation about career paths, scientific discovery, and medicine, inspiring the next generation of scientists and healthcare professionals."
+image: ../images/news/YoGloTalks.png
+---
+
+![](../images/news/YoGloTalks.png){fig-align="center" width=85%}
+
+Dr. Weldy joined **YoGlo Talks**, a high school student-led 
+podcast dedicated to educating and inspiring young people about 
+science, medicine, and global health.
+
+In the episode, Dr. Weldy discusses his career path as a 
+physician-scientist, the intersection of scientific research and 
+clinical medicine, and opportunities for young people interested 
+in pursuing careers in science and healthcare.
+
+YoGlo Talks is an initiative of **YoGlo**, a nonprofit 
+organization dedicated to educating and empowering youth 
+to advance global health equity through awareness campaigns, service 
+projects, and fundraising efforts. The organization seeks to engage 
+young people in addressing important global health challenges, 
+including healthcare disparities, access to clean water, and 
+disease prevention.
+
+The Weldy Lab is excited to support student-led initiatives that 
+promote scientific curiosity, encourage youth leadership, and inspire 
+the next generation of scientists and physicians.
+
+### Listen to the podcast
+
+<iframe
+  style="border-radius:12px"
+  src="https://open.spotify.com/embed/episode/17kVF0v0ueKPrLjR0wbZzq"
+  width="100%"
+  height="352"
+  frameborder="0"
+  allowfullscreen=""
+  allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+  loading="lazy">
+</iframe>
+
+[Listen to the episode on Spotify →](https://open.spotify.com/episode/17kVF0v0ueKPrLjR0wbZzq)
