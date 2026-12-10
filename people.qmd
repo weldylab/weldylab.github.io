@@ -22,6 +22,14 @@ listing:
     page-size: 12
 ---
 
+![](images/HolidayDinner2026.png){fig-align="center" width="85%" fig-alt="Weldy Lab celebrating the holidays together"}
+
+::: {.text-center}
+*Weldy Lab holiday dinner — December 2026*
+:::
+
+---
+
 ## Lab members
 
 ::: {#lab}
