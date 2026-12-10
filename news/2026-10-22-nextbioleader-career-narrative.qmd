@@ -47,6 +47,7 @@ pursuing careers in the biosciences.
 *Good Luck — Bad Luck: Defining Your Narrative in Research and Medicine*
 
 <video
+  id="nextbioleader-video"
   controls
   playsinline
   preload="none"
@@ -55,6 +56,63 @@ pursuing careers in the biosciences.
   <source src="../videos/NextBioLeaderTalk.mp4" type="video/mp4">
   Your browser does not support embedded video playback.
 </video>
+
+<script>
+(function() {
+  const video = document.getElementById("nextbioleader-video");
+  const milestones = [10, 25, 50, 75, 90, 100];
+  const recorded = new Set();
+  let started = false;
+
+  function trackEvent(eventName, parameters = {}) {
+    if (typeof gtag === "function") {
+      gtag("event", eventName, {
+        video_title: "Next BioLeader - Defining Your Narrative",
+        ...parameters
+      });
+    }
+  }
+
+  video.addEventListener("playing", function() {
+    if (!started) {
+      trackEvent("nextbioleader_start");
+      started = true;
+    }
+  });
+
+  function trackProgress() {
+    if (!Number.isFinite(video.duration) || video.duration <= 0) return;
+
+    let watched = 0;
+
+    for (let i = 0; i < video.played.length; i++) {
+      watched += video.played.end(i) - video.played.start(i);
+    }
+
+    const percent = (watched / video.duration) * 100;
+
+    milestones.forEach(function(milestone) {
+      const threshold = milestone === 100 ? 99.9 : milestone;
+
+      if (percent >= threshold && !recorded.has(milestone)) {
+        recorded.add(milestone);
+
+        trackEvent("nextbioleader_" + milestone, {
+          video_percent: milestone,
+          video_watched_seconds: Math.round(watched)
+        });
+      }
+    });
+  }
+
+  video.addEventListener("timeupdate", trackProgress);
+
+  video.addEventListener("ended", function() {
+    trackProgress();
+    trackEvent("nextbioleader_ended");
+  });
+})();
+</script>
 
 *Next BioLeader Physician-Scientist Series | October 22, 2026 | 51 minutes*
 
